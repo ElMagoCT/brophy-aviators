@@ -1,18 +1,18 @@
 {
     "schemaVersion":  1,
-    "generated":  1796074824469,
-    "generatedIso":  "2026-11-30T13:40:24-08:00",
+    "generated":  1796075724568,
+    "generatedIso":  "2026-11-30T13:55:24-08:00",
     "club":  {
                  "name":  "Brophy Aviators Club",
                  "sim":  "Microsoft Flight Simulator 2024"
              },
     "weekStart":  1795935600000,
     "totals":  {
-                   "clubMs":  287253409,
-                   "weekMs":  3716947,
+                   "clubMs":  287705509,
+                   "weekMs":  4169048,
                    "pilots":  25,
                    "activePilots7":  5,
-                   "flights":  174
+                   "flights":  175
                },
     "pilots":  [
                    {
@@ -26,15 +26,15 @@
                        "name":  "Lewkowitz",
                        "totalMs":  104477779,
                        "weekMs":  761914,
-                       "lastSeen":  1796069250641,
+                       "lastSeen":  1796075182156,
                        "flights":  19
                    },
                    {
                        "name":  "Jared R.",
-                       "totalMs":  11712572,
-                       "weekMs":  256701,
-                       "lastSeen":  1796074799718,
-                       "flights":  5
+                       "totalMs":  12164672,
+                       "weekMs":  708802,
+                       "lastSeen":  1796075700750,
+                       "flights":  6
                    },
                    {
                        "name":  "Hudson B",
@@ -194,6 +194,11 @@
     "recent":  [
                    {
                        "name":  "Jared R.",
+                       "start":  1796074772911,
+                       "flownMs":  147684
+                   },
+                   {
+                       "name":  "Jared R.",
                        "start":  1796074439139,
                        "flownMs":  229907
                    },
@@ -261,11 +266,6 @@
                        "name":  "Andrew T",
                        "start":  1795470001639,
                        "flownMs":  745523
-                   },
-                   {
-                       "name":  "Cyrus G.",
-                       "start":  1795468241667,
-                       "flownMs":  893103
                    }
                ],
     "schedule":  {
