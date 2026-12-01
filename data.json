@@ -1,18 +1,18 @@
 {
     "schemaVersion":  1,
-    "generated":  1796148625053,
-    "generatedIso":  "2026-12-01T10:10:25-08:00",
+    "generated":  1796149525074,
+    "generatedIso":  "2026-12-01T10:25:25-08:00",
     "club":  {
                  "name":  "Brophy Aviators Club",
                  "sim":  "Microsoft Flight Simulator 2024"
              },
     "weekStart":  1795935600000,
     "totals":  {
-                   "clubMs":  267911578,
-                   "weekMs":  66413202,
+                   "clubMs":  268148800,
+                   "weekMs":  66650424,
                    "pilots":  25,
-                   "activePilots7":  7,
-                   "flights":  178
+                   "activePilots7":  8,
+                   "flights":  179
                },
     "pilots":  [
                    {
@@ -24,17 +24,17 @@
                    },
                    {
                        "name":  "Andrew T",
-                       "totalMs":  29624430,
-                       "weekMs":  3475499,
-                       "lastSeen":  1796148598802,
+                       "totalMs":  29667480,
+                       "weekMs":  3518548,
+                       "lastSeen":  1796148641854,
                        "flights":  25
                    },
                    {
                        "name":  "Jared R.",
-                       "totalMs":  12368847,
-                       "weekMs":  912976,
-                       "lastSeen":  1796075904926,
-                       "flights":  7
+                       "totalMs":  12435918,
+                       "weekMs":  980048,
+                       "lastSeen":  1796149372119,
+                       "flights":  8
                    },
                    {
                        "name":  "Jackson R",
@@ -44,18 +44,18 @@
                        "flights":  8
                    },
                    {
+                       "name":  "Cyrus G.",
+                       "totalMs":  23301604,
+                       "weekMs":  127101,
+                       "lastSeen":  1796149499614,
+                       "flights":  12
+                   },
+                   {
                        "name":  "Hudson B",
                        "totalMs":  28749051,
                        "weekMs":  67123,
                        "lastSeen":  1796055748233,
                        "flights":  24
-                   },
-                   {
-                       "name":  "Cyrus G.",
-                       "totalMs":  23174503,
-                       "weekMs":  0,
-                       "lastSeen":  1795469134807,
-                       "flights":  12
                    },
                    {
                        "name":  "Lewkowitz",
@@ -193,6 +193,16 @@
                ],
     "recent":  [
                    {
+                       "name":  "Jared R.",
+                       "start":  1796149305020,
+                       "flownMs":  67072
+                   },
+                   {
+                       "name":  "Andrew T",
+                       "start":  1796147754476,
+                       "flownMs":  887339
+                   },
+                   {
                        "name":  "Jackson R",
                        "start":  1796143373806,
                        "flownMs":  448825
@@ -256,16 +266,6 @@
                        "name":  "Hudson B",
                        "start":  1795563428794,
                        "flownMs":  683476
-                   },
-                   {
-                       "name":  "Andrew T",
-                       "start":  1795549252491,
-                       "flownMs":  481010
-                   },
-                   {
-                       "name":  "Andrew T",
-                       "start":  1795537301615,
-                       "flownMs":  1238970
                    }
                ],
     "schedule":  {
