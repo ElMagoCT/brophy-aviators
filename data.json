@@ -1,18 +1,18 @@
 {
     "schemaVersion":  1,
-    "generated":  1796253024908,
-    "generatedIso":  "2026-12-02T15:10:25-08:00",
+    "generated":  1796253924909,
+    "generatedIso":  "2026-12-02T15:25:25-08:00",
     "club":  {
                  "name":  "Brophy Aviators Club",
                  "sim":  "Microsoft Flight Simulator 2024"
              },
     "weekStart":  1795935600000,
     "totals":  {
-                   "clubMs":  278029741,
-                   "weekMs":  76531367,
+                   "clubMs":  278160295,
+                   "weekMs":  76661920,
                    "pilots":  25,
                    "activePilots7":  8,
-                   "flights":  184
+                   "flights":  185
                },
     "pilots":  [
                    {
@@ -59,10 +59,10 @@
                    },
                    {
                        "name":  "Jacob S.",
-                       "totalMs":  17556211,
-                       "weekMs":  562204,
-                       "lastSeen":  1796253022469,
-                       "flights":  17
+                       "totalMs":  17686765,
+                       "weekMs":  692757,
+                       "lastSeen":  1796253153026,
+                       "flights":  18
                    },
                    {
                        "name":  "Hudson B",
@@ -193,6 +193,11 @@
                ],
     "recent":  [
                    {
+                       "name":  "Jacob S.",
+                       "start":  1796252457101,
+                       "flownMs":  692757
+                   },
+                   {
                        "name":  "Lewkowitz",
                        "start":  1796248322089,
                        "flownMs":  37264
@@ -261,11 +266,6 @@
                        "name":  "Jackson R",
                        "start":  1796142915355,
                        "flownMs":  308779
-                   },
-                   {
-                       "name":  "Jared R.",
-                       "start":  1796075354058,
-                       "flownMs":  535385
                    }
                ],
     "schedule":  {
