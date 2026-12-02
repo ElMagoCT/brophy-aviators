@@ -1,15 +1,15 @@
 {
     "schemaVersion":  1,
-    "generated":  1796240424793,
-    "generatedIso":  "2026-12-02T11:40:24-08:00",
+    "generated":  1796247624927,
+    "generatedIso":  "2026-12-02T13:40:25-08:00",
     "club":  {
                  "name":  "Brophy Aviators Club",
                  "sim":  "Microsoft Flight Simulator 2024"
              },
     "weekStart":  1795935600000,
     "totals":  {
-                   "clubMs":  276654987,
-                   "weekMs":  75156612,
+                   "clubMs":  276725307,
+                   "weekMs":  75226932,
                    "pilots":  25,
                    "activePilots7":  7,
                    "flights":  183
@@ -24,9 +24,9 @@
                    },
                    {
                        "name":  "Andrew T",
-                       "totalMs":  31623321,
-                       "weekMs":  5474389,
-                       "lastSeen":  1796236590164,
+                       "totalMs":  31693641,
+                       "weekMs":  5544709,
+                       "lastSeen":  1796247617053,
                        "flights":  25
                    },
                    {
