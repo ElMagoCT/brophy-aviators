@@ -9,7 +9,11 @@ fonts (Barlow, Share Tech Mono) as the kiosk.
 
 | Path | |
 |---|---|
-| `index.html`, `assets/site.js`, `assets/site.css` | the home page: open/closed, stats, leaderboard (week / all-time, name search), recent flights, next 7 days of lab hours, join |
+| `index.html`, `assets/site.css` | the home page (rebuilt 2026-12-02): tower hero, the simulator, the board (stats, leaderboard week / all-time with name search, recent flights), next 7 days of lab hours, join |
+| `assets/scene.js`, `assets/main.js` | the hero drawing (chapel tower, arcade, aircraft as generated SVG) and all motion; `?still` on the URL shows the reduced-motion version |
+| `assets/data.js`, `assets/config.js` | reads `data.json` and draws the live sections; the data, join-form and posters addresses |
+| `assets/vendor/anime-4.5.0.umd.min.js` | anime.js 4.5.0 (MIT), pinned and local |
+| `assets/posters.css` | the first home page's stylesheet, still used by `posters/` |
 | `assets/chart.js` | the sectional chart background, copied from the kiosk; adds a `tall` (portrait) layout used by phones and the posters |
 | `assets/posters.js` | the poster list shared by the home page and `posters/` |
 | `data.json` | **written by the kiosk, never by hand** (see below) |
