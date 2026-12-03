@@ -119,7 +119,7 @@ ol,ul{list-style:none}
 }
 
 /* ------------------------------------------------------------ the sim (night chart) */
-.sim{position:relative;background:var(--night);color:var(--paper);overflow:hidden}
+.sim{position:relative;background:var(--night);color:var(--paper);overflow:hidden;overflow:clip}
 .sim .wrap{padding-top:clamp(40px,7vw,90px)}
 .sim .kick{color:var(--cyan)}
 .simbg{position:absolute;left:50%;top:44%;width:0;height:0;will-change:transform}
@@ -150,6 +150,16 @@ ol,ul{list-style:none}
 .specs b{font-weight:600;font-size:clamp(21px,2.3vw,30px);line-height:1.08}
 .specs li>span:last-child:not(.no){color:rgba(247,245,238,.74)}
 
+.rigwrap{padding-top:clamp(24px,4vw,48px)}
+.rig{background:var(--paper);color:var(--ink);border:2px solid var(--cyan);padding:18px 20px 20px}
+.rig .legend{color:var(--blue)}
+.rig .legend .right{color:var(--muted);opacity:1}
+.rigcanvas{display:block;width:100%;height:clamp(320px,58vh,600px);margin-top:8px;touch-action:pan-y}
+.parts{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.parts button{font-family:var(--mono);font-size:13px;letter-spacing:.1em;text-transform:uppercase;background:var(--white);color:var(--ink);border:2px solid var(--ink);padding:8px 11px;cursor:pointer;border-radius:0;transition:transform .2s cubic-bezier(.2,.8,.2,1)}
+.parts button:hover{transform:translateY(-2px)}
+.parts button[aria-pressed="true"]{background:var(--ink);color:var(--white)}
+@media (max-width:560px){.rig{padding:16px 12px 16px}.rigcanvas{height:clamp(300px,52vh,420px)}}
 .marquee{margin-top:clamp(48px,8vw,110px);overflow:hidden;white-space:nowrap;will-change:transform}
 .mrow{display:inline-flex;gap:.6em;font-weight:600;text-transform:uppercase;font-size:clamp(52px,10vw,150px);line-height:1;color:transparent;-webkit-text-stroke:2px var(--cyan);will-change:transform}
 .mrow span::after{content:"\2708";-webkit-text-stroke:0;color:var(--magenta);font-size:.5em;margin-left:.6em;vertical-align:.25em}

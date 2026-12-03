@@ -11,6 +11,7 @@ fonts (Barlow, Share Tech Mono) as the kiosk.
 |---|---|
 | `index.html`, `assets/site.css` | the home page (rebuilt 2026-12-02): tower hero, the simulator, the board (stats, leaderboard week / all-time with name search, recent flights), next 7 days of lab hours, join |
 | `assets/scene.js`, `assets/main.js` | the hero drawing (chapel tower, arcade, aircraft as generated SVG) and all motion; `?still` on the URL shows the reduced-motion version |
+| `assets/sim3d.js`, `assets/sim-view.js` | the 3D block model of the rig and the room in the simulator section. `sim3d.js` began as the kiosk's viewer and has the room added here (its header lists the differences); `sim-view.js` mounts it, builds the part buttons and keeps the page scrollable |
 | `assets/data.js`, `assets/config.js` | reads `data.json` and draws the live sections; the data, join-form and posters addresses |
 | `assets/vendor/anime-4.5.0.umd.min.js` | anime.js 4.5.0 (MIT), pinned and local |
 | `assets/posters.css` | the first home page's stylesheet, still used by `posters/` |
