@@ -26,7 +26,7 @@
   }
   function mount() {
     if (view) return;
-    view = window.Sim3D.mount(canvas, { spin: !still, labels: true, yaw: 6.1, pitch: 0.46, distance: canvas.clientWidth < 520 ? 8 : 6.2, font: "'Share Tech Mono', Consolas, monospace" });
+    view = window.Sim3D.mount(canvas, { spin: !still, labels: true, yaw: 6.1, pitch: 0.5, distance: canvas.clientWidth < 520 ? 5.8 : 6, font: "'Share Tech Mono', Consolas, monospace" });
     canvas.style.touchAction = 'pan-y';
     if (cur) view.focus(cur, LONG);
     if (!box.children.length) {
@@ -39,6 +39,10 @@
       });
     }
   }
+  /* zoom buttons: the page keeps the wheel, so zooming is two buttons */
+  Array.prototype.forEach.call(document.querySelectorAll('[data-rigzoom]'), function (b) {
+    b.addEventListener('click', function () { if (view && view.zoom) view.zoom(parseFloat(b.getAttribute('data-rigzoom'))); });
+  });
   function unmount() { if (view) { view.stop(); view = null; } }
 
   /* the page keeps the wheel; a touch the browser turns into a scroll ends the drag */

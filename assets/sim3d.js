@@ -19,11 +19,14 @@
  * desk. Sizes are in metres and are close, not surveyed.
  *
  * WEBSITE COPY, CHANGED 2026-12-03 - no longer identical to the kiosk's
- * sim3d.js. Added here: the room around the rig (cabinet, desk, ledge with the
- * glider, shelving, cable cover - groups "cab", "desk", "room"), the kiosk
- * screen moved onto the cabinet, the PC moved under the desk, a wider floor
- * grid and a camera target re-centred on the whole room. Nothing else differs.
- */
+ * sim3d.js. Differences, all marked "website copy" below:
+ *   - the room around the rig (groups "cab", "desk", "room", "glider"), with
+ *     walls that are left out while they are on the camera's side
+ *   - the monitor ("kiosk" group) and the VR headset moved onto the desk, the
+ *     PC moved under it
+ *   - camera tilt sign fixed: the original looks UP from under the floor
+ *   - a wider floor grid, a camera target on the whole room, view.zoom(step),
+ *     labels reordered and capped at 7 (4 under 520 px wide) */
 (function(){
 "use strict";
 
@@ -37,17 +40,20 @@ var GROUP = {
   thr:    { line: "#b9348a", fill: "#ffffff", name: "Jet throttle and switch panel (WINWING)" },
   stick:  { line: "#b9348a", fill: "#ffffff", name: "Side stick (WINWING)" },
   tv:     { line: "#1c1c1c", fill: "#ffffff", name: "Outside view: 4K TV" },
-  kiosk:  { line: "#c8a765", fill: "#ffffff", name: "The kiosk screen" },
+  kiosk:  { line: "#c8a765", fill: "#ffffff", name: "Monitor on the desk" },
   vr:     { line: "#2f7f8a", fill: "#ffffff", name: "VR headset (Pimax Crystal Light)" },
   pc:     { line: "#1c1c1c", fill: "#ffffff", name: "The computer: RTX 4090" },
-  cab:    { line: "#1c1c1c", fill: "#ffffff", name: "Cabinet: kiosk screen and keyboard on top" },
-  desk:   { line: "#c8a765", fill: "#ffffff", name: "Desk: monitor and keyboard, PC underneath" },
-  room:   { line: "#8a8a84", fill: "#f4f2ea", name: "The room: ledge with the ASW 28 glider, shelves" }
+  cab:    { line: "#1c1c1c", fill: "#ffffff", name: "Cabinet: keyboard and control box on top" },
+  desk:   { line: "#c8a765", fill: "#ffffff", name: "Desk: PC underneath, stool in front" },
+  room:   { line: "#8a8a84", fill: "#f4f2ea", name: "The room: arch and ledge, window wall, shelving, poster board" },
+  glider: { line: "#c0392b", fill: "#ffffff", name: "RC glider (ASW 28) in the arch" }
 };
 
 /* ---- the model: boxes [group, cx, cy, cz, sx, sy, sz, optional fill, optional rotX degrees] ---- */
 var B = [];
-function box(g, cx, cy, cz, sx, sy, sz, fill, tilt){ B.push({ g: g, c: [cx, cy, cz], s: [sx, sy, sz], fill: fill || null, tilt: tilt || 0 }); }
+function box(g, cx, cy, cz, sx, sy, sz, fill, tilt){ var b = { g: g, c: [cx, cy, cz], s: [sx, sy, sz], fill: fill || null, tilt: tilt || 0 }; B.push(b); return b; }
+/* website copy: a wall is left out of the picture while it stands between the camera and the room */
+function wall(cx, cy, cz, sx, sy, sz, fill){ box("room", cx, cy, cz, sx, sy, sz, fill || "#f4f2ea").wall = true; }
 
 /* motion frame: two rails, cross members, the actuator towers */
 box("frame", -0.30, 0.06, 0.20, 0.06, 0.06, 1.90);
@@ -98,88 +104,127 @@ box("stick", 0.46, 0.46, 0.05, 0.20, 0.06, 0.20, "#1c1c1c");
 box("stick", 0.46, 0.60, 0.05, 0.05, 0.24, 0.05, "#1c1c1c", 8);
 box("stick", 0.46, 0.76, 0.03, 0.08, 0.10, 0.07);
 box("frame", 0.46, 0.23, 0.05, 0.05, 0.40, 0.05);
-/* VR headset, parked on the yoke housing */
-box("vr", -0.08, 1.14, 0.76, 0.20, 0.10, 0.12);
-box("vr", -0.08, 1.14, 0.69, 0.16, 0.07, 0.02, "#1c1c1c");
 /* the TV on its rolling stand */
 box("tv", 0.00, 1.45, 2.10, 1.45, 0.83, 0.05, "#cfe3f5");
 box("tv", 0.00, 0.60, 2.14, 0.06, 1.00, 0.06);
 box("tv", 0.00, 0.05, 2.14, 0.80, 0.05, 0.50);
-/* ---- the space around the rig (website copy, 2026-12-03: Micah asked for "the
- * space ... the desk and keyboard shelf and stuff"). Laid out from the same
- * walk-round video (the frames at 194-218 s): a white cabinet to the right of
- * the rig with the kiosk screen, the wireless keyboard and a black box on top;
- * beyond it the wooden desk with a monitor and keyboard, the PC and a stool
- * underneath; a long white ledge down the left side with the ASW 28 glider
- * lying on it; black shelving in the far left corner; a yellow cable cover on
- * the floor. Positions are judged by eye from a hand-held video. Long pieces
+/* ---- the room around the rig (website copy, 2026-12-03; Micah: "add the room
+ * and the rc glider in the arch", "the layout is a bit wrong"). Re-laid from 74
+ * frames of the walk-round video between 188 s and 232 s:
+ *   - LEFT of the rig a waist-high white ledge runs alongside it; it is the sill
+ *     of a wide arched opening into the next (carpeted) room. The RC glider
+ *     (ASW 28) lies on it: wing along the ledge, nose over the rig side. A black
+ *     panel leans on the ledge's back end. Nothing is drawn beyond the arch
+ *     (Micah's call): the shelving stands in the corner by the window wall.
+ *   - AHEAD, the TV on its rolling stand in front of the window wall.
+ *   - RIGHT-AHEAD, beside the TV stand, the wooden desk: monitor, keyboard, the
+ *     VR headset parked on it, the PC under its left end, a stool in front.
+ *   - RIGHT of the seat, the white two-door cabinet (doors to the rig), with the
+ *     wireless keyboard and the black control box on top; the yellow cable
+ *     cover on the floor between rig and desk.
+ *   - BEHIND on the right, the oak-framed poster board.
+ * Positions and sizes are judged by eye from a hand-held video. Long pieces
  * are cut into segments so the back-to-front painting sorts them properly. */
-/* the white cabinet, right of the rig */
-box("cab", 1.25, 0.46, 0.28, 0.50, 0.92, 0.56);
-box("cab", 1.25, 0.46, 0.84, 0.50, 0.92, 0.56);
-box("cab", 1.22, 0.935, 0.22, 0.36, 0.02, 0.14, "#1c1c1c");     /* the wireless keyboard */
-box("cab", 1.26, 0.99, 0.56, 0.26, 0.14, 0.20, "#1c1c1c");      /* the black box */
-/* the kiosk monitor, standing on the cabinet */
-box("kiosk", 1.25, 1.24, 0.98, 0.56, 0.34, 0.03, "#fbf6e3", 0);
-box("kiosk", 1.25, 1.00, 1.00, 0.04, 0.16, 0.04);
-box("kiosk", 1.25, 0.93, 1.00, 0.22, 0.02, 0.16);
-/* the wooden desk beyond it: top in three boards, white legs, monitor, keyboard, stool */
-box("desk", 2.30, 0.74, 0.20, 0.70, 0.04, 0.50, "#e9cf9a");
-box("desk", 2.30, 0.74, 0.70, 0.70, 0.04, 0.50, "#e9cf9a");
-box("desk", 2.30, 0.74, 1.20, 0.70, 0.04, 0.50, "#e9cf9a");
-box("desk", 2.00, 0.36, 0.00, 0.05, 0.72, 0.05);
-box("desk", 2.60, 0.36, 0.00, 0.05, 0.72, 0.05);
-box("desk", 2.00, 0.36, 1.40, 0.05, 0.72, 0.05);
-box("desk", 2.60, 0.36, 1.40, 0.05, 0.72, 0.05);
-box("desk", 2.50, 1.04, 0.55, 0.03, 0.34, 0.56, "#ffffff");      /* desk monitor */
-box("desk", 2.50, 0.81, 0.55, 0.04, 0.12, 0.04);
-box("desk", 2.22, 0.77, 0.55, 0.14, 0.02, 0.40, "#1c1c1c");      /* desk keyboard */
-box("desk", 1.78, 0.60, 1.05, 0.32, 0.04, 0.32, "#1c1c1c");      /* stool */
-box("desk", 1.78, 0.29, 1.05, 0.04, 0.58, 0.04, "#1c1c1c");
-/* the PC, under the desk */
-box("pc", 2.30, 0.26, 1.10, 0.24, 0.50, 0.50);
-box("pc", 2.176, 0.40, 1.10, 0.004, 0.09, 0.09, "#b9348a");
-box("pc", 2.176, 0.26, 1.10, 0.004, 0.09, 0.09, "#2f7f8a");
-box("pc", 2.176, 0.12, 1.10, 0.004, 0.09, 0.09, "#2b4d9c");
-/* the ledge down the left side, with the glider lying on it */
-box("room", -1.40, 0.50, -0.40, 0.30, 1.00, 0.90, "#f4f2ea");
-box("room", -1.40, 0.50,  0.50, 0.30, 1.00, 0.90, "#f4f2ea");
-box("room", -1.40, 0.50,  1.40, 0.30, 1.00, 0.90, "#f4f2ea");
-box("room", -1.40, 0.50,  2.30, 0.30, 1.00, 0.90, "#f4f2ea");
-box("room", -1.40, 1.03, 0.45, 0.16, 0.02, 1.00, "#ffffff");     /* wing */
-box("room", -1.40, 1.03, 1.45, 0.16, 0.02, 1.00, "#ffffff");
-box("room", -1.34, 1.08, 1.30, 0.08, 0.09, 0.90, "#ffffff");     /* fuselage */
-box("room", -1.34, 1.16, 0.90, 0.02, 0.12, 0.10, "#c0392b");     /* fin */
-/* black shelving in the far left corner */
-box("room", -0.85, 0.25, 3.10, 0.95, 0.03, 0.40, "#3a3a3a");
-box("room", -0.85, 0.80, 3.10, 0.95, 0.03, 0.40, "#3a3a3a");
-box("room", -0.85, 1.35, 3.10, 0.95, 0.03, 0.40, "#3a3a3a");
-box("room", -0.85, 1.85, 3.10, 0.95, 0.03, 0.40, "#3a3a3a");
-box("room", -1.31, 0.93, 2.92, 0.03, 1.86, 0.03, "#3a3a3a");
-box("room", -0.39, 0.93, 2.92, 0.03, 1.86, 0.03, "#3a3a3a");
-box("room", -1.31, 0.93, 3.28, 0.03, 1.86, 0.03, "#3a3a3a");
-box("room", -0.39, 0.93, 3.28, 0.03, 1.86, 0.03, "#3a3a3a");
-box("room", -1.05, 0.95, 3.10, 0.24, 0.26, 0.24, "#ffffff");     /* buckets on the shelves */
-box("room", -0.70, 0.95, 3.10, 0.24, 0.26, 0.24, "#ffffff");
-/* the yellow cable cover on the floor */
-box("room", 1.75, 0.02, -0.35, 0.12, 0.03, 0.90, "#f2d21b");
-
+/* the white cabinet, right of the seat */
+box("cab", 1.20, 0.50, -0.12, 0.45, 1.00, 0.45);
+box("cab", 1.20, 0.50,  0.33, 0.45, 1.00, 0.45);
+box("cab", 1.20, 1.012, -0.14, 0.14, 0.02, 0.36, "#1c1c1c");    /* the wireless keyboard */
+box("cab", 1.20, 1.07, 0.32, 0.24, 0.14, 0.26, "#1c1c1c");       /* the black control box */
+box("cab", 1.075, 1.07, 0.27, 0.01, 0.04, 0.04, "#2b4d9c");
+box("cab", 1.075, 1.07, 0.36, 0.01, 0.04, 0.04, "#c0392b");
+/* the wooden desk, right of the TV stand under the windows: top in three boards */
+box("desk", 1.20, 0.74, 2.08, 0.50, 0.04, 0.70, "#e9cf9a");
+box("desk", 1.70, 0.74, 2.08, 0.50, 0.04, 0.70, "#e9cf9a");
+box("desk", 2.20, 0.74, 2.08, 0.50, 0.04, 0.70, "#e9cf9a");
+box("desk", 1.00, 0.36, 1.78, 0.05, 0.72, 0.05);
+box("desk", 2.40, 0.36, 1.78, 0.05, 0.72, 0.05);
+box("desk", 1.00, 0.36, 2.38, 0.05, 0.72, 0.05);
+box("desk", 2.40, 0.36, 2.38, 0.05, 0.72, 0.05);
+box("desk", 1.95, 0.77, 1.96, 0.40, 0.02, 0.14, "#1c1c1c");      /* desk keyboard */
+box("desk", 1.62, 0.60, 1.30, 0.32, 0.04, 0.32, "#1c1c1c");      /* stool */
+box("desk", 1.62, 0.29, 1.30, 0.04, 0.58, 0.04, "#1c1c1c");
+/* the monitor on the desk */
+box("kiosk", 1.95, 1.06, 2.24, 0.56, 0.34, 0.03, "#fbf6e3", 0);
+box("kiosk", 1.95, 0.83, 2.26, 0.04, 0.14, 0.04);
+box("kiosk", 1.95, 0.77, 2.26, 0.22, 0.02, 0.16);
+/* the VR headset, parked on the desk */
+box("vr", 1.32, 0.82, 2.02, 0.20, 0.10, 0.12);
+box("vr", 1.32, 0.82, 1.95, 0.16, 0.07, 0.02, "#1c1c1c");
+/* the PC, under the left end of the desk */
+box("pc", 1.22, 0.26, 2.10, 0.24, 0.50, 0.50);
+box("pc", 1.22, 0.40, 1.846, 0.09, 0.09, 0.004, "#b9348a");
+box("pc", 1.22, 0.26, 1.846, 0.09, 0.09, 0.004, "#2f7f8a");
+box("pc", 1.22, 0.12, 1.846, 0.09, 0.09, 0.004, "#2b4d9c");
+/* the yellow cable cover */
+box("room", 0.85, 0.02, 1.05, 0.12, 0.03, 1.10, "#f2d21b");
+/* the ledge on the left: the sill of the arch */
+box("room", -1.25, 0.43, -0.55, 0.50, 0.86, 0.70, "#f4f2ea");
+box("room", -1.25, 0.43,  0.15, 0.50, 0.86, 0.70, "#f4f2ea");
+box("room", -1.25, 0.43,  0.85, 0.50, 0.86, 0.70, "#f4f2ea");
+box("room", -1.25, 0.43,  1.55, 0.50, 0.86, 0.70, "#f4f2ea");
+box("room", -0.96, 0.30, -0.98, 0.45, 0.60, 0.04, "#1c1c1c", 14); /* the black panel leaning on its end */
+/* the arch over the ledge: two piers and a stepped soffit */
+wall(-1.38, 1.25, -1.20, 0.24, 2.50, 0.60);
+wall(-1.38, 1.25,  2.25, 0.24, 2.50, 0.70);
+wall(-1.38, 2.18, -0.66, 0.24, 0.64, 0.48);
+wall(-1.38, 2.28, -0.18, 0.24, 0.44, 0.48);
+wall(-1.38, 2.33,  0.30, 0.24, 0.34, 0.48);
+wall(-1.38, 2.33,  0.78, 0.24, 0.34, 0.48);
+wall(-1.38, 2.28,  1.26, 0.24, 0.44, 0.48);
+wall(-1.38, 2.18,  1.70, 0.24, 0.64, 0.40);
+/* the RC glider on the ledge: wing along it, fuselage across, T-tail on the far side */
+box("glider", -1.22, 0.92, 0.55, 0.18, 0.025, 2.10, "#ffffff");      /* the wing, one piece */
+box("glider", -1.22, 0.925, -0.57, 0.11, 0.02, 0.14, "#c0392b");  /* red wing tips */
+box("glider", -1.22, 0.925,  1.67, 0.11, 0.02, 0.14, "#c0392b");
+box("glider", -0.98, 0.91, 0.55, 0.56, 0.11, 0.11, "#ffffff");    /* fuselage pod, nose over the rig side */
+box("glider", -0.98, 0.975, 0.55, 0.24, 0.04, 0.08, "#8fa9bd");   /* canopy */
+box("glider", -1.36, 0.91, 0.55, 0.22, 0.05, 0.05, "#ffffff");    /* tail boom, kept inside the arch */
+box("glider", -1.44, 1.00, 0.55, 0.08, 0.20, 0.02, "#ffffff");    /* fin */
+box("glider", -1.44, 1.10, 0.55, 0.10, 0.015, 0.36, "#ffffff");   /* T-tail */
+/* black shelving with white buckets, in the corner by the window wall (Micah:
+   nothing is drawn beyond the arch) */
+box("room", -0.90, 0.25, 2.52, 0.80, 0.03, 0.40, "#3a3a3a");
+box("room", -0.90, 0.80, 2.52, 0.80, 0.03, 0.40, "#3a3a3a");
+box("room", -0.90, 1.35, 2.52, 0.80, 0.03, 0.40, "#3a3a3a");
+box("room", -0.90, 1.85, 2.52, 0.80, 0.03, 0.40, "#3a3a3a");
+box("room", -1.29, 0.93, 2.34, 0.03, 1.86, 0.03, "#3a3a3a");
+box("room", -0.51, 0.93, 2.34, 0.03, 1.86, 0.03, "#3a3a3a");
+box("room", -1.29, 0.93, 2.70, 0.03, 1.86, 0.03, "#3a3a3a");
+box("room", -0.51, 0.93, 2.70, 0.03, 1.86, 0.03, "#3a3a3a");
+box("room", -1.06, 0.95, 2.52, 0.24, 0.26, 0.24, "#ffffff");
+box("room", -0.74, 0.95, 2.52, 0.24, 0.26, 0.24, "#ffffff");
+box("room", -0.90, 1.50, 2.52, 0.24, 0.26, 0.24, "#ffffff");
+/* the window wall behind the TV and the desk, with two windows */
+wall(-0.85, 1.25, 2.86, 1.30, 2.50, 0.12);
+wall( 0.45, 1.25, 2.86, 1.30, 2.50, 0.12);
+wall( 1.75, 1.25, 2.86, 1.30, 2.50, 0.12);
+wall( 0.20, 1.35, 2.79, 1.10, 1.60, 0.02, "#d6e6f2");
+wall( 1.75, 1.35, 2.79, 1.10, 1.60, 0.02, "#d6e6f2");
+/* the oak-framed poster board, behind on the right */
+box("room", 1.05, 1.00, -1.55, 1.00, 1.60, 0.04, "#f4f2ea");
+box("room", 0.53, 0.95, -1.55, 0.05, 1.90, 0.06, "#d9a55a");
+box("room", 1.57, 0.95, -1.55, 0.05, 1.90, 0.06, "#d9a55a");
+box("room", 0.53, 0.05, -1.55, 0.08, 0.10, 0.50, "#d9a55a");
+box("room", 1.57, 0.05, -1.55, 0.08, 0.10, 0.50, "#d9a55a");
+box("room", 0.85, 1.40, -1.575, 0.26, 0.36, 0.004, "#d9662b");
+box("room", 1.25, 1.25, -1.575, 0.26, 0.36, 0.004, "#2b4d9c");
 /* website copy: ordered so the first seven (four on a phone) give the layout of
    the room; the part buttons under the model name everything else */
 var LABELS = [
   { g: "tv",     at: [0.00, 1.90, 2.10] },
   { g: "frame",  at: [-0.30, 0.12, -0.70] },
-  { g: "desk",   at: [2.30, 0.78, 0.10] },
-  { g: "cab",    at: [1.25, 0.94, 0.10] },
+  { g: "glider", at: [-1.22, 0.96, 1.30] },
+  { g: "desk",   at: [2.30, 0.78, 1.90] },
+  { g: "cab",    at: [1.20, 1.02, -0.30] },
   { g: "yoke",   at: [-0.08, 1.12, 0.40] },
+  { g: "room",   at: [-1.38, 2.40, 0.55] },
   { g: "pedals", at: [0.20, 0.34, 1.00] },
-  { g: "room",   at: [-1.40, 1.10, 1.90] },
-  { g: "kiosk",  at: [1.25, 1.42, 0.98] },
-  { g: "pc",     at: [2.30, 0.52, 1.10] },
+  { g: "kiosk",  at: [1.95, 1.24, 2.24] },
+  { g: "pc",     at: [1.22, 0.52, 1.86] },
+  { g: "vr",     at: [1.32, 0.88, 2.02] },
   { g: "quad",   at: [0.36, 1.26, 0.70] },
   { g: "thr",    at: [-0.50, 0.74, 0.18] },
-  { g: "stick",  at: [0.46, 0.84, 0.03] },
-  { g: "vr",     at: [-0.08, 1.22, 0.76] }
+  { g: "stick",  at: [0.46, 0.84, 0.03] }
 ];
 
 /* ---- geometry ---- */
@@ -205,7 +250,7 @@ function mount(canvas, opt){
   opt = opt || {};
   var ctx = canvas.getContext("2d");
   var yaw = (opt.yaw === undefined ? 2.55 : opt.yaw), pitch = (opt.pitch === undefined ? 0.30 : opt.pitch);
-  var dist = opt.distance || 5.2, target = [0.45, 0.70, 0.80];   /* website copy: re-centred on the whole room */
+  var dist = opt.distance || 5.2, target = [0.10, 0.85, 0.65];   /* website copy: re-centred on the whole room */
   var spin = opt.spin !== false, labels = opt.labels !== false, focus = null, focusUntil = 0;
   var dragging = false, lastX = 0, lastY = 0, lastTouch = 0, raf = 0, dead = false, W = 0, H = 0, dpr = 1, lastT = 0;
   var font = opt.font || "'Share Tech Mono', Consolas, monospace";
@@ -218,7 +263,7 @@ function mount(canvas, opt){
   }
   function project(p){
     var x = p[0] - target[0], y = p[1] - target[1], z = p[2] - target[2];
-    var cy = Math.cos(yaw), sy = Math.sin(yaw), cp = Math.cos(pitch), sp = Math.sin(pitch);
+    var cy = Math.cos(yaw), sy = Math.sin(yaw), cp = Math.cos(pitch), sp = -Math.sin(pitch);   /* website copy: minus = seen from ABOVE (it looked up from under the floor) */
     var x1 = x * cy - z * sy, z1 = x * sy + z * cy;
     var y2 = y * cp - z1 * sp, z2 = y * sp + z1 * cp;
     var d = z2 + dist, f = Math.min(W, H) * 1.25;
@@ -226,7 +271,7 @@ function mount(canvas, opt){
     return [W / 2 + x1 * f / d, H * 0.56 - y2 * f / d, d];
   }
   function viewDir(n){            /* the normal, turned into camera space: z < 0 faces us */
-    var cy = Math.cos(yaw), sy = Math.sin(yaw), cp = Math.cos(pitch), sp = Math.sin(pitch);
+    var cy = Math.cos(yaw), sy = Math.sin(yaw), cp = Math.cos(pitch), sp = -Math.sin(pitch);
     var x1 = n[0] * cy - n[2] * sy, z1 = n[0] * sy + n[2] * cy;
     return [x1, n[1] * cp - z1 * sp, n[1] * sp + z1 * cp];
   }
@@ -247,19 +292,22 @@ function mount(canvas, opt){
     /* the floor: a chart grid */
     ctx.lineWidth = 1; ctx.strokeStyle = "rgba(28,28,28,.10)";
     var i, a, b2;
-    for(i = -3; i <= 5; i++){
-      a = project([i * 0.6, 0, -1.4]); b2 = project([i * 0.6, 0, 3.5]);
+    for(i = -4; i <= 4; i++){
+      if(i * 0.6 < -1.5) continue;
+      a = project([i * 0.6, 0, -2.1]); b2 = project([i * 0.6, 0, 2.8]);
       ctx.beginPath(); ctx.moveTo(a[0], a[1]); ctx.lineTo(b2[0], b2[1]); ctx.stroke();
     }
-    for(i = -2; i <= 5; i++){
-      a = project([-1.8, 0, i * 0.7]); b2 = project([3.0, 0, i * 0.7]);
+    for(i = -3; i <= 4; i++){
+      a = project([-1.5, 0, i * 0.7]); b2 = project([2.4, 0, i * 0.7]);
       ctx.beginPath(); ctx.moveTo(a[0], a[1]); ctx.lineTo(b2[0], b2[1]); ctx.stroke();
     }
 
     /* every visible face of every box, far to near */
     var faces = [], k, f;
     for(k = 0; k < B.length; k++){
-      var bx = B[k], cs = corners(bx), ps = [];
+      var bx = B[k];
+      if(bx.wall && project(bx.c)[2] < dist - 0.35) continue;      /* a wall on the camera's side of the room */
+      var cs = corners(bx), ps = [];
       for(i = 0; i < 8; i++) ps.push(project(cs[i]));
       var t = bx.tilt * Math.PI / 180, ct = Math.cos(t), st = Math.sin(t);
       for(f = 0; f < 6; f++){
@@ -319,7 +367,7 @@ function mount(canvas, opt){
   function move(e){
     if(!dragging) return;
     yaw -= (e.clientX - lastX) * 0.008; pitch += (e.clientY - lastY) * 0.005;
-    pitch = Math.max(0.05, Math.min(1.2, pitch));
+    pitch = Math.max(0.05, Math.min(1.45, pitch));
     lastX = e.clientX; lastY = e.clientY; lastTouch = performance.now();
   }
   function up(){ dragging = false; lastTouch = performance.now(); }
@@ -335,6 +383,7 @@ function mount(canvas, opt){
   return {
     focus: function(g, ms){ focus = GROUP[g] ? g : null; focusUntil = performance.now() + (ms || 6000); },
     spin: function(v){ spin = !!v; },
+    zoom: function(step){ dist = Math.max(3.2, Math.min(9, dist + step)); lastTouch = performance.now(); },   /* website copy */
     view: function(y, p){ yaw = y; if(p !== undefined) pitch = p; },
     paint: paint,                 /* draw one frame now (a still picture, or a page that is not being shown) */
     stop: function(){ dead = true; window.cancelAnimationFrame(raf); canvas.removeEventListener("pointerdown", down); canvas.removeEventListener("pointermove", move); window.removeEventListener("pointerup", up); canvas.removeEventListener("wheel", wheel); },
