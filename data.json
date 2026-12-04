@@ -1,7 +1,7 @@
 {
     "schemaVersion":  1,
-    "generated":  1796331324645,
-    "generatedIso":  "2026-12-03T13:55:24-07:00",
+    "generated":  1796368224943,
+    "generatedIso":  "2026-12-04T00:10:25-07:00",
     "club":  {
                  "name":  "Brophy Aviators Club",
                  "sim":  "Microsoft Flight Simulator 2024"
@@ -272,40 +272,6 @@
                      "closedLabel":  "Class in session",
                      "source":  "imported 2026-10-07 08:47",
                      "days":  [
-                                  {
-                                      "date":  "2026-12-03",
-                                      "dow":  "Thu",
-                                      "dowFull":  "Thursday",
-                                      "label":  "Dec 3",
-                                      "open":  true,
-                                      "note":  "",
-                                      "windows":  [
-                                                      {
-                                                          "from":  "07:00",
-                                                          "to":  "09:30",
-                                                          "startIso":  "2026-12-03T07:00:00-07:00",
-                                                          "endIso":  "2026-12-03T09:30:00-07:00"
-                                                      },
-                                                      {
-                                                          "from":  "10:50",
-                                                          "to":  "11:40",
-                                                          "startIso":  "2026-12-03T10:50:00-07:00",
-                                                          "endIso":  "2026-12-03T11:40:00-07:00"
-                                                      },
-                                                      {
-                                                          "from":  "13:00",
-                                                          "to":  "13:10",
-                                                          "startIso":  "2026-12-03T13:00:00-07:00",
-                                                          "endIso":  "2026-12-03T13:10:00-07:00"
-                                                      },
-                                                      {
-                                                          "from":  "14:30",
-                                                          "to":  "16:00",
-                                                          "startIso":  "2026-12-03T14:30:00-07:00",
-                                                          "endIso":  "2026-12-03T16:00:00-07:00"
-                                                      }
-                                                  ]
-                                  },
                                   {
                                       "date":  "2026-12-04",
                                       "dow":  "Fri",
@@ -785,6 +751,17 @@
                                       "dow":  "Wed",
                                       "dowFull":  "Wednesday",
                                       "label":  "Dec 23",
+                                      "open":  false,
+                                      "note":  "Winter break",
+                                      "windows":  [
+
+                                                  ]
+                                  },
+                                  {
+                                      "date":  "2026-12-24",
+                                      "dow":  "Thu",
+                                      "dowFull":  "Thursday",
+                                      "label":  "Dec 24",
                                       "open":  false,
                                       "note":  "Winter break",
                                       "windows":  [
