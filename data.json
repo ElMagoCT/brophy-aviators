@@ -1,15 +1,15 @@
 {
     "schemaVersion":  1,
-    "generated":  1796454624769,
-    "generatedIso":  "2026-12-05T00:10:24-07:00",
+    "generated":  1796676742057,
+    "generatedIso":  "2026-12-07T13:52:23-07:00",
     "club":  {
                  "name":  "Brophy Aviators Club",
                  "sim":  "Microsoft Flight Simulator 2024"
              },
-    "weekStart":  1795935600000,
+    "weekStart":  1796540400000,
     "totals":  {
                    "clubMs":  289477689,
-                   "weekMs":  75728117,
+                   "weekMs":  0,
                    "pilots":  25,
                    "activePilots7":  9,
                    "flights":  193
@@ -18,72 +18,44 @@
                    {
                        "name":  "B McNutt",
                        "totalMs":  62711067,
-                       "weekMs":  61200000,
+                       "weekMs":  0,
                        "lastSeen":  1795458903687,
                        "flights":  1
                    },
                    {
                        "name":  "Andrew T",
                        "totalMs":  37218815,
-                       "weekMs":  4820208,
+                       "weekMs":  0,
                        "lastSeen":  1796421091670,
+                       "flights":  25
+                   },
+                   {
+                       "name":  "Hudson B",
+                       "totalMs":  30086689,
+                       "weekMs":  0,
+                       "lastSeen":  1796396281725,
                        "flights":  25
                    },
                    {
                        "name":  "Lewkowitz",
                        "totalMs":  29031463,
-                       "weekMs":  2112042,
+                       "weekMs":  0,
                        "lastSeen":  1796421920002,
                        "flights":  25
                    },
                    {
-                       "name":  "Jacob S.",
-                       "totalMs":  19444696,
-                       "weekMs":  1757931,
-                       "lastSeen":  1796411114288,
-                       "flights":  20
-                   },
-                   {
                        "name":  "Cyrus G.",
                        "totalMs":  24647572,
-                       "weekMs":  1473070,
+                       "weekMs":  0,
                        "lastSeen":  1796163584806,
                        "flights":  14
                    },
                    {
-                       "name":  "Hudson B",
-                       "totalMs":  30086689,
-                       "weekMs":  1337638,
-                       "lastSeen":  1796396281725,
-                       "flights":  25
-                   },
-                   {
-                       "name":  "Dean M",
-                       "totalMs":  1891849,
-                       "weekMs":  1052732,
-                       "lastSeen":  1796330740535,
-                       "flights":  2
-                   },
-                   {
-                       "name":  "Jared R.",
-                       "totalMs":  12435918,
-                       "weekMs":  980048,
-                       "lastSeen":  1796149372119,
-                       "flights":  8
-                   },
-                   {
-                       "name":  "Jackson R",
-                       "totalMs":  3240611,
-                       "weekMs":  757604,
-                       "lastSeen":  1796143822659,
-                       "flights":  8
-                   },
-                   {
-                       "name":  "Micah T.",
-                       "totalMs":  10506702,
-                       "weekMs":  236844,
-                       "lastSeen":  1796314357258,
-                       "flights":  13
+                       "name":  "Jacob S.",
+                       "totalMs":  19444696,
+                       "weekMs":  0,
+                       "lastSeen":  1796411114288,
+                       "flights":  20
                    },
                    {
                        "name":  "Greyson P",
@@ -91,6 +63,20 @@
                        "weekMs":  0,
                        "lastSeen":  1794008064770,
                        "flights":  14
+                   },
+                   {
+                       "name":  "Jared R.",
+                       "totalMs":  12435918,
+                       "weekMs":  0,
+                       "lastSeen":  1796149372119,
+                       "flights":  8
+                   },
+                   {
+                       "name":  "Micah T.",
+                       "totalMs":  10506702,
+                       "weekMs":  0,
+                       "lastSeen":  1796314357258,
+                       "flights":  13
                    },
                    {
                        "name":  "Fr. DelToro",
@@ -142,6 +128,13 @@
                        "flights":  1
                    },
                    {
+                       "name":  "Jackson R",
+                       "totalMs":  3240611,
+                       "weekMs":  0,
+                       "lastSeen":  1796143822659,
+                       "flights":  8
+                   },
+                   {
                        "name":  "Zane R.",
                        "totalMs":  2946575,
                        "weekMs":  0,
@@ -153,6 +146,13 @@
                        "totalMs":  2695634,
                        "weekMs":  0,
                        "lastSeen":  1795204207612,
+                       "flights":  2
+                   },
+                   {
+                       "name":  "Dean M",
+                       "totalMs":  1891849,
+                       "weekMs":  0,
+                       "lastSeen":  1796330740535,
                        "flights":  2
                    },
                    {
@@ -272,28 +272,6 @@
                      "closedLabel":  "Class in session",
                      "source":  "imported 2026-10-07 08:47",
                      "days":  [
-                                  {
-                                      "date":  "2026-12-05",
-                                      "dow":  "Sat",
-                                      "dowFull":  "Saturday",
-                                      "label":  "Dec 5",
-                                      "open":  false,
-                                      "note":  "",
-                                      "windows":  [
-
-                                                  ]
-                                  },
-                                  {
-                                      "date":  "2026-12-06",
-                                      "dow":  "Sun",
-                                      "dowFull":  "Sunday",
-                                      "label":  "Dec 6",
-                                      "open":  false,
-                                      "note":  "",
-                                      "windows":  [
-
-                                                  ]
-                                  },
                                   {
                                       "date":  "2026-12-07",
                                       "dow":  "Mon",
@@ -735,6 +713,28 @@
                                       "label":  "Dec 25",
                                       "open":  false,
                                       "note":  "Winter break",
+                                      "windows":  [
+
+                                                  ]
+                                  },
+                                  {
+                                      "date":  "2026-12-26",
+                                      "dow":  "Sat",
+                                      "dowFull":  "Saturday",
+                                      "label":  "Dec 26",
+                                      "open":  false,
+                                      "note":  "",
+                                      "windows":  [
+
+                                                  ]
+                                  },
+                                  {
+                                      "date":  "2026-12-27",
+                                      "dow":  "Sun",
+                                      "dowFull":  "Sunday",
+                                      "label":  "Dec 27",
+                                      "open":  false,
+                                      "note":  "",
                                       "windows":  [
 
                                                   ]
