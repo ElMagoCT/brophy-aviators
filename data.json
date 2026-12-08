@@ -1,7 +1,7 @@
 {
     "schemaVersion":  1,
-    "generated":  1796713824761,
-    "generatedIso":  "2026-12-08T00:10:24-07:00",
+    "generated":  1796748925144,
+    "generatedIso":  "2026-12-08T09:55:25-07:00",
     "club":  {
                  "name":  "Brophy Aviators Club",
                  "sim":  "Microsoft Flight Simulator 2024"
@@ -11,7 +11,7 @@
                    "clubMs":  290910046,
                    "weekMs":  1432356,
                    "pilots":  25,
-                   "activePilots7":  9,
+                   "activePilots7":  8,
                    "flights":  195
                },
     "pilots":  [
