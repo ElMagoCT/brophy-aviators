@@ -1,18 +1,18 @@
 {
     "schemaVersion":  1,
-    "generated":  1796748925144,
-    "generatedIso":  "2026-12-08T09:55:25-07:00",
+    "generated":  1796754325303,
+    "generatedIso":  "2026-12-08T11:25:25-07:00",
     "club":  {
                  "name":  "Brophy Aviators Club",
                  "sim":  "Microsoft Flight Simulator 2024"
              },
     "weekStart":  1796540400000,
     "totals":  {
-                   "clubMs":  290910046,
-                   "weekMs":  1432356,
+                   "clubMs":  291080602,
+                   "weekMs":  1602912,
                    "pilots":  25,
                    "activePilots7":  8,
-                   "flights":  195
+                   "flights":  197
                },
     "pilots":  [
                    {
@@ -28,6 +28,13 @@
                        "weekMs":  670569,
                        "lastSeen":  1796677546821,
                        "flights":  4
+                   },
+                   {
+                       "name":  "Fr. DelToro",
+                       "totalMs":  9526672,
+                       "weekMs":  170556,
+                       "lastSeen":  1796753748006,
+                       "flights":  9
                    },
                    {
                        "name":  "B McNutt",
@@ -84,13 +91,6 @@
                        "weekMs":  0,
                        "lastSeen":  1796314357258,
                        "flights":  13
-                   },
-                   {
-                       "name":  "Fr. DelToro",
-                       "totalMs":  9356116,
-                       "weekMs":  0,
-                       "lastSeen":  1794867808653,
-                       "flights":  7
                    },
                    {
                        "name":  "Grayson Mackle",
@@ -193,6 +193,16 @@
                ],
     "recent":  [
                    {
+                       "name":  "Fr. DelToro",
+                       "start":  1796753641671,
+                       "flownMs":  102298
+                   },
+                   {
+                       "name":  "Fr. DelToro",
+                       "start":  1796753522235,
+                       "flownMs":  68258
+                   },
+                   {
                        "name":  "Andrew T",
                        "start":  1796679559205,
                        "flownMs":  761787
@@ -256,16 +266,6 @@
                        "name":  "Jacob S.",
                        "start":  1796320688647,
                        "flownMs":  483123
-                   },
-                   {
-                       "name":  "Micah T.",
-                       "start":  1796314132064,
-                       "flownMs":  225162
-                   },
-                   {
-                       "name":  "Jacob S.",
-                       "start":  1796252457101,
-                       "flownMs":  692757
                    }
                ],
     "schedule":  {
