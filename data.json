@@ -1,26 +1,26 @@
 {
     "schemaVersion":  1,
-    "generated":  1796847925091,
-    "generatedIso":  "2026-12-09T13:25:25-07:00",
+    "generated":  1796848825059,
+    "generatedIso":  "2026-12-09T13:40:25-07:00",
     "club":  {
                  "name":  "Brophy Aviators Club",
                  "sim":  "Microsoft Flight Simulator 2024"
              },
     "weekStart":  1796540400000,
     "totals":  {
-                   "clubMs":  294327176,
-                   "weekMs":  4849486,
+                   "clubMs":  295153031,
+                   "weekMs":  5675341,
                    "pilots":  26,
                    "activePilots7":  12,
-                   "flights":  203
+                   "flights":  204
                },
     "pilots":  [
                    {
                        "name":  "Dean M",
-                       "totalMs":  3803554,
-                       "weekMs":  1911704,
-                       "lastSeen":  1796847900615,
-                       "flights":  6
+                       "totalMs":  4629409,
+                       "weekMs":  2737559,
+                       "lastSeen":  1796848726481,
+                       "flights":  7
                    },
                    {
                        "name":  "Jackson R",
@@ -200,6 +200,11 @@
                ],
     "recent":  [
                    {
+                       "name":  "Dean M",
+                       "start":  1796847009432,
+                       "flownMs":  1717004
+                   },
+                   {
                        "name":  "Jackson R",
                        "start":  1796837985350,
                        "flownMs":  1389670
@@ -268,11 +273,6 @@
                        "name":  "Jacob S.",
                        "start":  1796409853247,
                        "flownMs":  1260994
-                   },
-                   {
-                       "name":  "Andrew T",
-                       "start":  1796406765985,
-                       "flownMs":  2590975
                    }
                ],
     "schedule":  {
