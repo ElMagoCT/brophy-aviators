@@ -1,33 +1,33 @@
 {
     "schemaVersion":  1,
-    "generated":  1796830824999,
-    "generatedIso":  "2026-12-09T08:40:25-07:00",
+    "generated":  1796837124991,
+    "generatedIso":  "2026-12-09T10:25:25-07:00",
     "club":  {
                  "name":  "Brophy Aviators Club",
                  "sim":  "Microsoft Flight Simulator 2024"
              },
     "weekStart":  1796540400000,
     "totals":  {
-                   "clubMs":  291558444,
-                   "weekMs":  2080754,
-                   "pilots":  25,
-                   "activePilots7":  9,
-                   "flights":  198
+                   "clubMs":  291928249,
+                   "weekMs":  2450559,
+                   "pilots":  26,
+                   "activePilots7":  11,
+                   "flights":  201
                },
     "pilots":  [
+                   {
+                       "name":  "Dean M",
+                       "totalMs":  2794297,
+                       "weekMs":  902447,
+                       "lastSeen":  1796837119420,
+                       "flights":  5
+                   },
                    {
                        "name":  "Andrew T",
                        "totalMs":  37980602,
                        "weekMs":  761787,
                        "lastSeen":  1796680321013,
                        "flights":  25
-                   },
-                   {
-                       "name":  "Dean M",
-                       "totalMs":  2562419,
-                       "weekMs":  670569,
-                       "lastSeen":  1796677546821,
-                       "flights":  4
                    },
                    {
                        "name":  "DJDOUBLEA",
@@ -42,6 +42,20 @@
                        "weekMs":  170556,
                        "lastSeen":  1796753748006,
                        "flights":  9
+                   },
+                   {
+                       "name":  "Skyler G",
+                       "totalMs":  135001,
+                       "weekMs":  135001,
+                       "lastSeen":  1796836454846,
+                       "flights":  2
+                   },
+                   {
+                       "name":  "Spencer S",
+                       "totalMs":  352699,
+                       "weekMs":  2926,
+                       "lastSeen":  1796836264908,
+                       "flights":  1
                    },
                    {
                        "name":  "AA",
@@ -177,13 +191,6 @@
                        "flights":  1
                    },
                    {
-                       "name":  "Spencer S",
-                       "totalMs":  349773,
-                       "weekMs":  0,
-                       "lastSeen":  1791395332528,
-                       "flights":  1
-                   },
-                   {
                        "name":  "Gabriel E.",
                        "totalMs":  93578,
                        "weekMs":  0,
@@ -192,6 +199,21 @@
                    }
                ],
     "recent":  [
+                   {
+                       "name":  "Dean M",
+                       "start":  1796836664054,
+                       "flownMs":  225586
+                   },
+                   {
+                       "name":  "Skyler G",
+                       "start":  1796836382372,
+                       "flownMs":  72462
+                   },
+                   {
+                       "name":  "Skyler G",
+                       "start":  1796836314567,
+                       "flownMs":  62539
+                   },
                    {
                        "name":  "DJDOUBLEA",
                        "start":  1796830101882,
@@ -251,21 +273,6 @@
                        "name":  "Hudson B",
                        "start":  1796394940004,
                        "flownMs":  999656
-                   },
-                   {
-                       "name":  "Dean M",
-                       "start":  1796329687762,
-                       "flownMs":  1052732
-                   },
-                   {
-                       "name":  "Lewkowitz",
-                       "start":  1796328725807,
-                       "flownMs":  960708
-                   },
-                   {
-                       "name":  "Lewkowitz",
-                       "start":  1796325977527,
-                       "flownMs":  573493
                    }
                ],
     "schedule":  {
