@@ -1,18 +1,18 @@
 {
     "schemaVersion":  1,
-    "generated":  1796800224560,
-    "generatedIso":  "2026-12-09T00:10:24-07:00",
+    "generated":  1796830824999,
+    "generatedIso":  "2026-12-09T08:40:25-07:00",
     "club":  {
                  "name":  "Brophy Aviators Club",
                  "sim":  "Microsoft Flight Simulator 2024"
              },
     "weekStart":  1796540400000,
     "totals":  {
-                   "clubMs":  291080602,
-                   "weekMs":  1602912,
+                   "clubMs":  291558444,
+                   "weekMs":  2080754,
                    "pilots":  25,
-                   "activePilots7":  7,
-                   "flights":  197
+                   "activePilots7":  9,
+                   "flights":  198
                },
     "pilots":  [
                    {
@@ -30,11 +30,25 @@
                        "flights":  4
                    },
                    {
+                       "name":  "DJDOUBLEA",
+                       "totalMs":  4619076,
+                       "weekMs":  475425,
+                       "lastSeen":  1796830700183,
+                       "flights":  3
+                   },
+                   {
                        "name":  "Fr. DelToro",
                        "totalMs":  9526672,
                        "weekMs":  170556,
                        "lastSeen":  1796753748006,
                        "flights":  9
+                   },
+                   {
+                       "name":  "AA",
+                       "totalMs":  2698051,
+                       "weekMs":  2417,
+                       "lastSeen":  1796830098506,
+                       "flights":  2
                    },
                    {
                        "name":  "B McNutt",
@@ -107,13 +121,6 @@
                        "flights":  6
                    },
                    {
-                       "name":  "DJDOUBLEA",
-                       "totalMs":  4143651,
-                       "weekMs":  0,
-                       "lastSeen":  1793310938690,
-                       "flights":  2
-                   },
-                   {
                        "name":  "Bob Tyson",
                        "totalMs":  3994824,
                        "weekMs":  0,
@@ -147,13 +154,6 @@
                        "weekMs":  0,
                        "lastSeen":  1795038926297,
                        "flights":  4
-                   },
-                   {
-                       "name":  "AA",
-                       "totalMs":  2695634,
-                       "weekMs":  0,
-                       "lastSeen":  1795204207612,
-                       "flights":  2
                    },
                    {
                        "name":  "Josiah T",
@@ -192,6 +192,11 @@
                    }
                ],
     "recent":  [
+                   {
+                       "name":  "DJDOUBLEA",
+                       "start":  1796830101882,
+                       "flownMs":  470005
+                   },
                    {
                        "name":  "Fr. DelToro",
                        "start":  1796753641671,
@@ -261,11 +266,6 @@
                        "name":  "Lewkowitz",
                        "start":  1796325977527,
                        "flownMs":  573493
-                   },
-                   {
-                       "name":  "Jacob S.",
-                       "start":  1796320688647,
-                       "flownMs":  483123
                    }
                ],
     "schedule":  {
