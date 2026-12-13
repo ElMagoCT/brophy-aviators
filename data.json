@@ -1,96 +1,40 @@
 {
     "schemaVersion":  1,
-    "generated":  1797059424859,
-    "generatedIso":  "2026-12-12T00:10:24-07:00",
+    "generated":  1797145824638,
+    "generatedIso":  "2026-12-13T00:10:24-07:00",
     "club":  {
                  "name":  "Brophy Aviators Club",
                  "sim":  "Microsoft Flight Simulator 2024"
              },
-    "weekStart":  1796540400000,
+    "weekStart":  1797145200000,
     "totals":  {
                    "clubMs":  297125887,
-                   "weekMs":  7648197,
+                   "weekMs":  0,
                    "pilots":  26,
                    "activePilots7":  10,
                    "flights":  205
                },
     "pilots":  [
                    {
-                       "name":  "Dean M",
-                       "totalMs":  5084695,
-                       "weekMs":  3192845,
-                       "lastSeen":  1797006552908,
-                       "flights":  8
-                   },
-                   {
-                       "name":  "Andrew T",
-                       "totalMs":  39199753,
-                       "weekMs":  1980938,
-                       "lastSeen":  1796927310655,
-                       "flights":  25
-                   },
-                   {
-                       "name":  "Jackson R",
-                       "totalMs":  4630281,
-                       "weekMs":  1389670,
-                       "lastSeen":  1796839375053,
-                       "flights":  9
-                   },
-                   {
-                       "name":  "DJDOUBLEA",
-                       "totalMs":  4619076,
-                       "weekMs":  475425,
-                       "lastSeen":  1796830700183,
-                       "flights":  3
-                   },
-                   {
-                       "name":  "Hudson B",
-                       "totalMs":  30385095,
-                       "weekMs":  298406,
-                       "lastSeen":  1796855062711,
-                       "flights":  25
-                   },
-                   {
-                       "name":  "Fr. DelToro",
-                       "totalMs":  9526672,
-                       "weekMs":  170556,
-                       "lastSeen":  1796753748006,
-                       "flights":  9
-                   },
-                   {
-                       "name":  "Skyler G",
-                       "totalMs":  135001,
-                       "weekMs":  135001,
-                       "lastSeen":  1796836454846,
-                       "flights":  2
-                   },
-                   {
-                       "name":  "Spencer S",
-                       "totalMs":  352699,
-                       "weekMs":  2926,
-                       "lastSeen":  1796836264908,
-                       "flights":  1
-                   },
-                   {
-                       "name":  "AA",
-                       "totalMs":  2698051,
-                       "weekMs":  2417,
-                       "lastSeen":  1796830098506,
-                       "flights":  2
-                   },
-                   {
-                       "name":  "Micah T.",
-                       "totalMs":  10506715,
-                       "weekMs":  13,
-                       "lastSeen":  1796858978395,
-                       "flights":  13
-                   },
-                   {
                        "name":  "B McNutt",
                        "totalMs":  62711067,
                        "weekMs":  0,
                        "lastSeen":  1795458903687,
                        "flights":  1
+                   },
+                   {
+                       "name":  "Andrew T",
+                       "totalMs":  39199753,
+                       "weekMs":  0,
+                       "lastSeen":  1796927310655,
+                       "flights":  25
+                   },
+                   {
+                       "name":  "Hudson B",
+                       "totalMs":  30385095,
+                       "weekMs":  0,
+                       "lastSeen":  1796855062711,
+                       "flights":  25
                    },
                    {
                        "name":  "Lewkowitz",
@@ -128,11 +72,46 @@
                        "flights":  8
                    },
                    {
+                       "name":  "Micah T.",
+                       "totalMs":  10506715,
+                       "weekMs":  0,
+                       "lastSeen":  1796858978395,
+                       "flights":  13
+                   },
+                   {
+                       "name":  "Fr. DelToro",
+                       "totalMs":  9526672,
+                       "weekMs":  0,
+                       "lastSeen":  1796753748006,
+                       "flights":  9
+                   },
+                   {
                        "name":  "Grayson Mackle",
                        "totalMs":  5301857,
                        "weekMs":  0,
                        "lastSeen":  1794935443302,
                        "flights":  8
+                   },
+                   {
+                       "name":  "Dean M",
+                       "totalMs":  5084695,
+                       "weekMs":  0,
+                       "lastSeen":  1797006552908,
+                       "flights":  8
+                   },
+                   {
+                       "name":  "Jackson R",
+                       "totalMs":  4630281,
+                       "weekMs":  0,
+                       "lastSeen":  1796839375053,
+                       "flights":  9
+                   },
+                   {
+                       "name":  "DJDOUBLEA",
+                       "totalMs":  4619076,
+                       "weekMs":  0,
+                       "lastSeen":  1796830700183,
+                       "flights":  3
                    },
                    {
                        "name":  "Colton O.",
@@ -170,6 +149,13 @@
                        "flights":  4
                    },
                    {
+                       "name":  "AA",
+                       "totalMs":  2698051,
+                       "weekMs":  0,
+                       "lastSeen":  1796830098506,
+                       "flights":  2
+                   },
+                   {
                        "name":  "Josiah T",
                        "totalMs":  665456,
                        "weekMs":  0,
@@ -189,6 +175,20 @@
                        "weekMs":  0,
                        "lastSeen":  1794240802668,
                        "flights":  1
+                   },
+                   {
+                       "name":  "Spencer S",
+                       "totalMs":  352699,
+                       "weekMs":  0,
+                       "lastSeen":  1796836264908,
+                       "flights":  1
+                   },
+                   {
+                       "name":  "Skyler G",
+                       "totalMs":  135001,
+                       "weekMs":  0,
+                       "lastSeen":  1796836454846,
+                       "flights":  2
                    },
                    {
                        "name":  "Gabriel E.",
@@ -279,17 +279,6 @@
                      "closedLabel":  "Class in session",
                      "source":  "imported 2026-10-07 08:47",
                      "days":  [
-                                  {
-                                      "date":  "2026-12-12",
-                                      "dow":  "Sat",
-                                      "dowFull":  "Saturday",
-                                      "label":  "Dec 12",
-                                      "open":  false,
-                                      "note":  "",
-                                      "windows":  [
-
-                                                  ]
-                                  },
                                   {
                                       "date":  "2026-12-13",
                                       "dow":  "Sun",
@@ -615,6 +604,17 @@
                                       "label":  "Jan 1",
                                       "open":  false,
                                       "note":  "Winter break",
+                                      "windows":  [
+
+                                                  ]
+                                  },
+                                  {
+                                      "date":  "2027-01-02",
+                                      "dow":  "Sat",
+                                      "dowFull":  "Saturday",
+                                      "label":  "Jan 2",
+                                      "open":  false,
+                                      "note":  "",
                                       "windows":  [
 
                                                   ]
