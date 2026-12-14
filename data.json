@@ -1,17 +1,17 @@
 {
     "schemaVersion":  1,
-    "generated":  1797276324768,
-    "generatedIso":  "2026-12-14T12:25:24-07:00",
+    "generated":  1797277224832,
+    "generatedIso":  "2026-12-14T12:40:24-07:00",
     "club":  {
                  "name":  "Brophy Aviators Club",
                  "sim":  "Microsoft Flight Simulator 2024"
              },
     "weekStart":  1797145200000,
     "totals":  {
-                   "clubMs":  297891195,
-                   "weekMs":  765308,
+                   "clubMs":  298655719,
+                   "weekMs":  1529831,
                    "pilots":  26,
-                   "activePilots7":  10,
+                   "activePilots7":  11,
                    "flights":  205
                },
     "pilots":  [
@@ -21,6 +21,13 @@
                        "weekMs":  765308,
                        "lastSeen":  1797276250107,
                        "flights":  25
+                   },
+                   {
+                       "name":  "Zane R.",
+                       "totalMs":  3711099,
+                       "weekMs":  764523,
+                       "lastSeen":  1797277198279,
+                       "flights":  4
                    },
                    {
                        "name":  "B McNutt",
@@ -140,13 +147,6 @@
                        "weekMs":  0,
                        "lastSeen":  1793296052471,
                        "flights":  1
-                   },
-                   {
-                       "name":  "Zane R.",
-                       "totalMs":  2946575,
-                       "weekMs":  0,
-                       "lastSeen":  1795038926297,
-                       "flights":  4
                    },
                    {
                        "name":  "AA",
