@@ -10,5 +10,7 @@ window.BA_CONFIG = {
   DATA_URL: 'data.json',
   JOIN_URL: 'https://forms.gle/XQv9fGLGWvsgWXJi9',
   POSTERS_URL: 'posters/',
+  /* the private server behind "Sign in" (repo brophy-aviators-api); '' = no sign-in */
+  API_URL: 'https://sunny-torte-edd86d.netlify.app',
   REFRESH_MS: 5 * 60 * 1000
 };

@@ -278,3 +278,21 @@ button.link{font:inherit;letter-spacing:inherit;color:var(--blue);background:non
 .static .rings,.static .prop,.static #stars .tw{animation:none}
 .static .roll i{transform:none;top:0}
 @media (prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+/* ------------------------------------------------------------ sign in (signin.js) */
+.nav nav button{font:inherit;letter-spacing:inherit;text-transform:inherit;color:inherit;background:none;border:0;padding:6px 0;cursor:pointer;max-width:9em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.nav nav button[hidden]{display:none}
+.nav nav button:hover{text-decoration:underline;text-underline-offset:5px}
+@media (max-width:560px){.nav nav:has(button:not([hidden])) a[href="#hours"]{display:none}}
+dialog.sign{border:2px solid var(--blue);padding:0;width:min(400px,calc(100vw - 32px));background:var(--white);color:var(--ink)}
+dialog.sign::backdrop,dialog.console::backdrop{background:rgba(12,18,48,.72)}
+dialog.sign .in{padding:26px 24px 20px;display:grid;gap:14px;justify-items:start}
+dialog.sign h2{margin:0;font-size:30px;line-height:1.05}
+dialog.sign p{margin:0;overflow-wrap:anywhere}
+dialog.sign .g{min-height:44px}
+dialog.sign .stay{display:flex;gap:10px;align-items:flex-start;font-size:15px}
+dialog.sign .stay input{width:18px;height:18px;flex:none;margin:2px 0 0}
+dialog.sign .msg{color:var(--red);font-weight:600}
+dialog.sign .msg:empty{display:none}
+dialog.sign .close{font:inherit;font-size:15px;background:none;border:0;padding:6px 0;text-decoration:underline;cursor:pointer;color:var(--ink)}
+dialog.console{border:0;padding:0;margin:0 0 0 auto;width:min(920px,100vw);max-width:none;height:100vh;height:100dvh;max-height:none;background:var(--paper);overflow:auto}

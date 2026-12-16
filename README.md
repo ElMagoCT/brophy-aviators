@@ -17,6 +17,7 @@ fonts (Barlow, Share Tech Mono) as the kiosk.
 | `assets/posters.css` | the first home page's stylesheet, still used by `posters/` |
 | `assets/chart.js` | the sectional chart background, copied from the kiosk; adds a `tall` (portrait) layout used by phones and the posters |
 | `assets/posters.js` | the poster list shared by the home page and `posters/` |
+| `assets/signin.js`, `assets/admin.js`, `assets/admin.css` | Sign in with Google, and the admin console that opens for an admin (see below) |
 | `data.json` | **written by the kiosk, never by hand** (see below) |
 | `posters/` | gallery page, print-ready 11×17 PDFs, `preview/` PNGs |
 | `posters/src/` | poster sources — see `posters/README.md` |
@@ -36,8 +37,25 @@ touches `data.json`. **Pull before you push** — the kiosk commits here all day
 `windows[] {from,to,startIso,endIso}` as absolute Arizona instants. The page
 treats week numbers as zero once `weekStart` is more than 7 days old.
 
-## Preview
+## Sign in and the admin console
 
+This repo is public and the site has no server of its own, so nothing secret is
+here. "Sign in" is Google's button (the club's web client, the same one the FPV
+site uses); Google's answer goes to a small private server, repo
+`ElMagoCT/brophy-aviators-api` on Netlify (`API_URL` in `assets/config.js`),
+which checks it. Anybody may sign in and just stays on the page. An **admin** gets
+the console on top of it: whose ID unlocks the simulator, who is a leader, who is
+an admin, who is waiting for approval. The server decides that on every request;
+the page only shows it.
+
+The rules are `access.json` in the **private** repo
+`ElMagoCT/brophy-aviators-access`, one commit per change. The kiosk fetches them
+about every 30 s and writes `kiosk.json` back (who was refused, which rules it uses).
+
+Never put a token, a student ID or the student list in THIS repo. If the server does
+not answer there is no Sign in button and the page is what it was.
+
+## Preview
 ```bash
 cd brophy-aviators && python3 -m http.server 8796
 ```

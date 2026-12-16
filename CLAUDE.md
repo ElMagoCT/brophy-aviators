@@ -11,4 +11,7 @@ kiosk's sectional-chart look (Barlow + Share Tech Mono only). See `README.md`.
   repo is the paste-in prompt for the kiosk PC.
 - Posters: `cd posters/src && python3 gen_club.py && python3 build.py`. 01-06 are
   chart-series sheets; 20-25 frame the members' own art (`src/club/`) above a QR strip.
+- Sign in + admin console (2026-12-16): README "Sign in and the admin console". Server:
+  repo `brophy-aviators-api` (Netlify). Never commit tokens, student IDs or names from the
+  private access repo here. Local test: serve the folder, set `localStorage['ba.dev.api']`.
 - Preview: `python3 -m http.server 8796`.
