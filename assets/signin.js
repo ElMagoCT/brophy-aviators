@@ -9,7 +9,7 @@
  */
 (function () {
   'use strict';
-  var C = window.BA_CONFIG || {}, KEY = 'ba.auth.v1', GSI = 'https://accounts.google.com/gsi/client', V = '20261216b';
+  var C = window.BA_CONFIG || {}, KEY = 'ba.auth.v1', GSI = 'https://accounts.google.com/gsi/client', V = '20261216d';
   var API = C.API_URL || '', btn = document.getElementById('signin'), me = null, cfg = null, dlg = null, conDlg = null, loading = false;
   if (!btn) return;
   /* a test server, only for a page served from this computer */
@@ -93,19 +93,23 @@
     dlg.appendChild(box); if (!dlg.open) dlg.showModal();
   }
 
+  function ended() { document.documentElement.style.overflow = ''; window.BAConsole.stop(); }
+  function shut() { conDlg.close(); ended(); }
   function openConsole() {
     function go() {
       if (!conDlg) {
         conDlg = make('dialog', 'console'); conDlg.setAttribute('aria-label', 'Admin console'); document.body.appendChild(conDlg);
-        conDlg.addEventListener('close', function () { document.documentElement.style.overflow = ''; window.BAConsole.stop(); });
+        conDlg.addEventListener('cancel', function (e) { e.preventDefault(); shut(); });      /* Escape */
+        /* can come late, when the console is open again: then it is not about this one */
+        conDlg.addEventListener('close', function () { if (!conDlg.open) ended(); });
       }
       if (conDlg.open) return;
       document.documentElement.style.overflow = 'hidden'; conDlg.showModal();
       window.BAConsole.start(conDlg, {
         call: call, css: 'assets/admin.css?v=' + V,
-        close: function () { conDlg.close(); },
+        close: shut,
         /* why: 'account' = asked for the sheet; otherwise the server said no */
-        lost: function (why) { conDlg.close(); if (me && why !== 'account') me.admin = false; paint(); sheet(); }
+        lost: function (why) { shut(); if (me && why !== 'account') me.admin = false; paint(); sheet(); }
       });
     }
     if (window.BAConsole) { go(); return; }

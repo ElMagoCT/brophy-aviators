@@ -32,6 +32,9 @@ input:not([type=checkbox]),select{width:100%;height:46px;padding:0 12px;font:500
 .list li{display:flex;flex-wrap:wrap;gap:10px 12px;align-items:center;padding:12px 0;border-top:1px solid var(--hair)}
 .list li.editing{background:var(--paper);padding:16px}.editf{flex:1 1 100%}.ed{display:block;margin-bottom:10px;font-size:19px}
 #people{margin-top:12px}
+#seek{display:grid;grid-template-columns:1fr 170px;gap:12px}#qn{margin:10px 0}#more{margin:4px 0 14px}
+details{border-top:1px solid var(--hair);margin-top:6px;padding-top:14px}summary{cursor:pointer;font-weight:600;min-height:28px;color:var(--blue)}details[open] summary{margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}.chip{font:500 15px var(--sans);min-height:40px;padding:4px 14px;border:2px solid var(--hair);background:var(--white);color:var(--ink);cursor:pointer}.chip[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--white)}
 .who{flex:1 1 220px;min-width:0}.who b{font-weight:600;font-size:19px}.who span{display:block;color:var(--muted);font-size:15px;overflow-wrap:anywhere}
 .who .note{color:var(--blue)}.who .warn{color:var(--red)}
 .list li>select{width:auto;min-width:130px;height:40px}
@@ -39,5 +42,5 @@ input:not([type=checkbox]),select{width:100%;height:46px;padding:0 12px;font:500
 .log li{padding:8px 0;border-top:1px solid var(--hair);font-size:15px;overflow-wrap:anywhere}.log time{font-family:var(--mono);color:var(--muted);margin-right:12px}
 #toast{position:fixed;right:24px;bottom:24px;background:var(--ink);color:var(--white);padding:12px 20px;max-width:calc(100vw - 48px);opacity:0;pointer-events:none;transition:opacity .2s}
 #toast.show{opacity:1}
-@media (max-width:640px){.add,.seg{grid-template-columns:1fr}.seg button+button{border-left:0;border-top:2px solid var(--ink)}.brand{display:none}.list li>select{flex:1}}
+@media (max-width:640px){#hits li>.btn{flex:1 1 40%}#seek,.add,.seg{grid-template-columns:1fr}.seg button+button{border-left:0;border-top:2px solid var(--ink)}.brand{display:none}.list li>select{flex:1}}
 @media (prefers-reduced-motion:reduce){#toast{transition:none}}
